@@ -14,7 +14,7 @@
       { "name": "Conditions générales", "url": "docs/Terms.pdf" }
     ],
     "orderDate": "15-12-2026",
-    "deliveryDate": "22-12-2026 🕒 15 h 00 (quinze heures)",
+    "deliveryDate": "22-12-2026 🕒 15h",
     "pickup": { "street": "", "postal_code": "", "city": "", "country": "", "lat": "", "lng": "" },
     "delivery": {
       "street": "Avenue de la couronne 500",
