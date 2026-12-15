@@ -13,8 +13,8 @@
       { "name": "Facture", "url": "docs/Invoice.pdf" },
       { "name": "Conditions générales", "url": "docs/Terms.pdf" }
     ],
-    "orderDate": "18-08-2025",
-    "deliveryDate": "22-08-2025",
+    "orderDate": "15-12-2026",
+    "deliveryDate": "21-12-2026",
     "pickup": { "street": "", "postal_code": "", "city": "", "country": "", "lat": "", "lng": "" },
     "delivery": {
       "street": "Avenue de la couronne 500",
