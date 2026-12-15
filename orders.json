@@ -1,0 +1,28 @@
+{
+  "RG-2026-21157": {
+    "status": "En attente de paiement",
+    "statusClass": "en_attente",
+    "sender": "Martin Hansen, Gertraudstraße 2, 94034 Passau-Hacklberg, Allemagne",
+    "receiver": "Daniel Martin, Calle Atenas 28, 07189 Roca Llisa, Ibiza, Espagne",
+    "price": "6.200 €",
+    "description": "Fabricant : Piaggio<br>Modèle : MP3 500 HPE<br>Numéro de châssis : ZAPTA120200009532<br>Première immatriculation : 2020<br>Kilométrage selon le précédent propriétaire : 6.500 km<br>Puissance : 32 kW (44 ch)<br>Cylindrée : 493 cm³<br>Couleur : Gris<br><br>La scooter est entièrement fonctionnelle, sans chutes ni accidents.<br>Tous les papiers et clés sont inclus.",
+    "address": "Cycles Devos<br>Avenue de la couronne 500<br>1050 Bruxelles<br>Belgique<br>Téléphone : +32 479 397235",
+    "documents": [
+      { "name": "Bon de livraison", "url": "docs/Delivery_note.pdf" },
+      { "name": "Contrat de vente", "url": "docs/Purchase_Contract.pdf" },
+      { "name": "Facture", "url": "docs/Invoice.pdf" },
+      { "name": "Conditions générales", "url": "docs/Terms.pdf" }
+    ],
+    "orderDate": "18-08-2025",
+    "deliveryDate": "22-08-2025",
+    "pickup": { "street": "", "postal_code": "", "city": "", "country": "", "lat": "", "lng": "" },
+    "delivery": {
+      "street": "Avenue de la couronne 500",
+      "postal_code": "1050",
+      "city": "Bruxelles",
+      "country": "Belgique",
+      "lat": "",
+      "lng": ""
+    }
+  }
+}
