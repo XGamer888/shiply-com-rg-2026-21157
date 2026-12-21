@@ -1,6 +1,6 @@
 {
   "RL481528024465": {
-    "status": "Préparation au transport",
+    "status": "En attente de paiement",
     "statusClass": "en_attente",
     "sender": "Martin Hansen, Gertraudstraße 2, 94034 Passau-Hacklberg, Allemagne",
     "receiver": "Daniel Martin, Calle Atenas 28, 07189 Roca Llisa, Ibiza, Espagne",
@@ -14,7 +14,7 @@
       { "name": "Conditions générales", "url": "docs/Terms.pdf" }
     ],
     "orderDate": "15-12-2026",
-    "deliveryDate": "22-12-2026 🕒 15h",
+    "deliveryDate": "23-12-2026 🕟 16:30h",
     "pickup": { "street": "", "postal_code": "", "city": "", "country": "", "lat": "", "lng": "" },
     "delivery": {
       "street": "Avenue de la couronne 500",
